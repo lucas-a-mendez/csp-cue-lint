@@ -1,0 +1,1 @@
+Checks subtitle cue files and CSP header rules from a file path argument, emitting a line-buffered unified diff of policy violations.
